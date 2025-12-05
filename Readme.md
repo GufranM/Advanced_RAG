@@ -1,6 +1,6 @@
-Advanced RAG System
+### **Advanced RAG System with Multi-Modal Capabilities**
 
-🚀 Project Overview
+🚀 **Project Overview**
 
 State-of-the-art Retrieval-Augmented Generation system using best practices:
 
