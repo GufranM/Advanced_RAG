@@ -26,8 +26,11 @@ A state-of-the-art Retrieval-Augmented Generation (RAG) system implementing cutt
 - **Source Attribution**: Transparent citation of source documents for each answer
 - **Self-Querying**: Extracts filters from natural language queries
 
-## Live Demo
-- https://huggingface.co/spaces/GhufranAI/Advanced-RAG-Model
+## 🚀Live Demo
+- [https://huggingface.co/spaces/GhufranAI/Advanced-RAG-Model]
+
+
+  
 
 ## 🏗️ Architecture
 
